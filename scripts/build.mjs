@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -16,12 +17,19 @@ await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
 await cp(source, output, { recursive: true });
 
+// Keep a fresh page from reusing styles from an older layout.
+const stylesheetVersion = createHash('sha256')
+  .update(await readFile(join(output, 'assets/css/style.css')))
+  .digest('hex').slice(0, 12);
+
 async function render(directory) {
   for (const entry of await readdir(directory, { withFileTypes: true })) {
     const path = join(directory, entry.name);
     if (entry.isDirectory()) await render(path);
     else if (entry.name.endsWith('.html')) {
-      const text = (await readFile(path, 'utf8')).replaceAll('{{SITE_URL}}', origin);
+      const text = (await readFile(path, 'utf8'))
+        .replaceAll('{{SITE_URL}}', origin)
+        .replace(/href="(\/?assets\/css\/style\.css)"/g, (_, href) => `href="${href}?v=${stylesheetVersion}"`);
       await writeFile(path, text);
     }
   }
