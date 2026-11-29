@@ -4,8 +4,8 @@
 
 ## 地址和费用
 
-- 长期使用免费地址：<https://ningrui-xie.pages.dev>（首次创建 Cloudflare 项目时确认名称）。
-- 已有域名：<https://ningruixie.dev>，同时绑定到同一个网站。
+- 长期使用免费地址：<https://ningrui-xie.pages.dev>。
+- 已有域名：<https://ningruixie.dev> 和 <https://www.ningruixie.dev>，绑定到同一个网站。
 - 网站源码保存在私有仓库：<https://github.com/Tiffany-Xie/ningrui-xie-website>。
 - 使用 Cloudflare Pages 免费计划，不开通付费服务。
 - `.dev` 是已有的付费域名；域名续费与免费托管分开。即使以后不再续费，`pages.dev` 网站仍可使用。首次部署不会更改域名的自动续费设置。
@@ -23,7 +23,7 @@ public/
   favicon.svg            网站图标
   404.html               不存在页面的提示
   _headers               发布时的 HTTP 响应头
-site.config.json         正式地址及项目资料
+site.config.json         搜索引擎使用的正式地址
 scripts/build.mjs        生成 dist/ 和搜索引擎文件
 scripts/check.mjs        检查资源、锚点、脚本和发布目录
 AGENTS.md                后续协作约定
@@ -48,6 +48,8 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 
 ## 日常更新流程
 
+本地仓库使用已有的 GitHub SSH 认证，远程地址为 `git@github.com:Tiffany-Xie/ningrui-xie-website.git`，无需另外安装上传工具。换电脑时先配置 GitHub SSH 登录，再克隆这个仓库。
+
 1. 从 GitHub 的最新 `main` 开始，在一个修改分支上工作。
 2. 修改对应源文件，执行构建和检查。
 3. 推送分支并创建 Pull Request。Cloudflare 为同仓库的分支生成预览链接。
@@ -62,6 +64,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 
 | 设置 | 值 |
 | --- | --- |
+| Pages project | `ningrui-xie` |
 | Repository | `Tiffany-Xie/ningrui-xie-website` |
 | Production branch | `main` |
 | Framework preset | `None` |
@@ -71,6 +74,8 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 | Preview branches | 修改分支启用预览 |
 
 Cloudflare 的 GitHub App 仅授权这个网站仓库。DNS 绑定必须在 Pages 项目的 Custom domains 中完成，不要只手工添加 CNAME。
+
+这里只维护 Cloudflare 原生 Git 集成这一条发布流程。构建命令已包含文件检查，不另外增加 GitHub Actions 部署、上传脚本或定时任务。
 
 保留现有的 `bridge.ningruixie.dev` DNS 记录，它属于独立的隧道服务。将根域名和 `www` 用于网站，不修改 `bridge`。
 
