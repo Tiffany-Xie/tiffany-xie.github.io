@@ -92,10 +92,10 @@ section h2{margin:0;padding-right:32px;font-size:25px;line-height:1.2;font-weigh
 .work .meta{margin-top:4px;color:var(--soft)}
 .work .meta strong{font-weight:500;color:var(--ink)}
 
-#away{grid-template-rows:auto 1fr}
-#away h2{grid-area:1/1}
-#away .altitude{grid-area:2/1;align-self:start;margin-top:30px}
-#away .text{grid-area:1/2/3/3}
+#beyond{grid-template-rows:auto 1fr}
+#beyond h2{grid-area:1/1}
+#beyond .altitude{grid-area:2/1;align-self:start;margin-top:30px}
+#beyond .text{grid-area:1/2/3/3}
 .altitude svg{display:block;width:236px;height:auto}
 .altitude figcaption{margin-top:14px;font-size:16px;color:var(--soft)}
 .altitude text{font:400 15px "Fira Sans","Helvetica Neue",Arial,sans-serif;fill:var(--ink)}
@@ -105,9 +105,9 @@ section h2{margin:0;padding-right:32px;font-size:25px;line-height:1.2;font-weigh
   .bar-in{padding:0 22px}
   section{grid-template-columns:minmax(0,1fr);row-gap:14px;margin-top:64px}
   section h2{font-size:23px}
-  #away{grid-template-rows:none}
-  #away h2,#away .altitude,#away .text{grid-area:auto}
-  #away .altitude{margin-top:28px}
+  #beyond{grid-template-rows:none}
+  #beyond h2,#beyond .altitude,#beyond .text{grid-area:auto}
+  #beyond .altitude{margin-top:28px}
 }
 @media (max-width:640px){
   .bar-in{height:50px}
@@ -118,6 +118,10 @@ section h2{margin:0;padding-right:32px;font-size:25px;line-height:1.2;font-weigh
   header{grid-template-columns:minmax(0,1fr)}
   header .portrait{order:-1;width:104px;margin-bottom:30px}
   .path li{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:360px){
+  .jump{gap:6px}
+  .bar a{font-size:14px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
