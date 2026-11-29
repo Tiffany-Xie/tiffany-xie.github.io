@@ -72,7 +72,7 @@ for (const path of paths.filter(p => extname(p) === '.css')) {
 const homepage = htmlByPath.get(join(output, 'index.html')) || '';
 assert(homepage, 'dist/index.html must exist.');
 if (!homepage.includes(`<link rel="canonical" href="${new URL(config.url).origin}/">`)) errors.push('Canonical URL does not match site.config.json.');
-for (const required of ['404.html', 'favicon.svg', 'robots.txt', 'sitemap.xml', '_headers']) {
+for (const required of ['404.html', 'favicon.svg', 'robots.txt', 'sitemap.xml']) {
   try { await stat(join(output, required)); }
   catch { errors.push(`Missing production file: ${required}`); }
 }

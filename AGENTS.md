@@ -1,32 +1,33 @@
 # Project instructions
 
-## Ownership and source of truth
+## Source of truth
 
 - This is Ningrui Xie's personal academic website.
-- GitHub repository: `Tiffany-Xie/ningrui-xie-website`, private.
-- The current GitHub `main` branch is the source of truth. Fetch before making changes when Git authentication is available; inspect the working tree and preserve unrelated local changes.
+- Repository: `Tiffany-Xie/tiffany-xie.github.io`, public.
+- Published URL: `https://tiffany-xie.github.io/`.
+- GitHub main is the source of truth. Fetch before editing, inspect the working tree, and preserve unrelated changes.
 - Read README.md and site.config.json before editing.
 
 ## Implementation
 
-- Edit public/ and configuration or scripts. Never hand-edit generated dist/.
-- Preserve existing writing, visual design, portrait, and the protein/string interaction unless the user requests changes.
+- Edit public/ and the configuration or scripts. Never hand-edit generated dist/.
+- Preserve existing writing, design, portrait, and protein/string interaction unless the user requests changes.
 - Keep the website static, accessible, responsive, and dependency-free unless a new requirement warrants a change.
-- Keep styles in assets/css/style.css, navigation in assets/js/main.js, and the animation in assets/js/strings.js.
-- Only dist/ is published. Documentation, configuration, scripts, and Git history must remain outside the published directory.
+- Keep styles in assets/css/style.css, navigation in assets/js/main.js, and animation in assets/js/strings.js.
+- Only dist/ is published as the website. Do not copy project documentation, scripts, Git history, or credentials into it.
+- The current supervisors' names are bold links. Past supervisors remain ordinary links to preserve the visual hierarchy.
 
 ## Validation and release
 
 - Run `node scripts/build.mjs && node scripts/check.mjs` before pushing.
-- For layout or behavior changes, inspect the website in a browser at desktop and mobile widths. Check navigation, portrait loading, Pluck, Sound, and the custom 404 page where relevant.
-- Use a change branch and Pull Request for future updates, review the Cloudflare preview, and merge to main when the user requests publication or has explicitly authorized it. A clear deployment instruction is sufficient authorization; do not ask again without a concrete new requirement.
-- Cloudflare Pages builds and publishes main automatically; do not add a second competing production deployment workflow.
-- Never force-push main or overwrite remote work.
+- For layout or behavior changes, inspect the local preview at desktop and mobile widths and check the affected controls.
+- Use a change branch and Pull Request for future updates. Review locally; publish when the user requests it or has already authorized it. Do not ask again without a concrete new requirement.
+- .github/workflows/pages.yml is the only CI and publication workflow. Pull requests are checked; main is checked and deployed to GitHub Pages.
+- Do not recreate Cloudflare Pages, add a competing deployment pipeline, or force-push main.
+- After changing the GitHub username, follow the migration checklist in README.md, including the repository name, canonical URL, profile link, and local remote.
 
-## Domains and cost
+## Other resources
 
-- Use the Cloudflare Pages free plan and keep the project's pages.dev URL independently accessible.
-- Bind the existing ningruixie.dev domain without forcing the free pages.dev URL to redirect to it.
-- Do not purchase a domain, upgrade a plan, change domain renewal, or add paid services without a new explicit request.
-- Preserve the existing bridge.ningruixie.dev DNS record and its Cloudflare Tunnel.
-- Store no credentials or tokens in the project, Git history, frontend files, or documentation.
+- Do not purchase domains, change domain renewal, or add paid services without a new explicit request.
+- Preserve the independent bridge.ningruixie.dev DNS record and its Cloudflare Tunnel.
+- Store no credentials or tokens in the project or Git history.
