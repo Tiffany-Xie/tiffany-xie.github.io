@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ningrui Xie</title>
+<meta name="description" content="Ningrui Xie is a PhD student in computational biology at the University of Toronto, working on generative models and biomolecules.">
+<meta property="og:title" content="Ningrui Xie">
+<meta property="og:description" content="PhD student at the University of Toronto, SickKids and the Vector Institute.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="{{SITE_URL}}/">
+<meta property="og:url" content="{{SITE_URL}}/">
+<meta property="og:image" content="{{SITE_URL}}/assets/images/me.jpg">
+<meta property="og:image:alt" content="Ningrui Xie">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2c84">
+<script src="assets/js/strings.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<nav class="bar" aria-label="Sections">
+  <div class="bar-in">
+    <a class="home" href="#top">Ningrui Xie</a>
+    <div class="jump"><a href="#about">About</a><a href="#background">Background</a><a href="#research">Research</a><a href="#work">Work</a><a href="#away">Away</a></div>
+  </div>
+</nav>
+<main class="wrap" id="main-content">
+
+<header id="top">
+  <div>
+    <h1>Ningrui Xie</h1>
+    <p class="role">PhD student in computational biology<span>University of Toronto, SickKids, Vector Institute</span></p>
+    <p class="links"><a href="https://github.com/Tiffany-Xie">GitHub</a><a href="mailto:ningrui.xie@mail.utoronto.ca">ningrui.xie@mail.utoronto.ca</a></p>
+  </div>
+  <img class="portrait" src="assets/images/me.jpg" width="720" height="900" decoding="async" fetchpriority="high" alt="Ningrui Xie, smiling and making a peace sign in a forest">
+</header>
+
+<!-- To draw your own structure here, put a PDB file in this public directory and add data-structure="yourfile.pdb" to the canvas. -->
+<figure class="strings">
+  <canvas id="strings" tabindex="0" role="img" aria-label="A protein backbone drawn beside its x, y and z coordinates plotted along the chain as three strings, with their harmonics below. Press Enter to pluck it; use the left and right arrow keys to drop or restore the upper harmonics."></canvas>
+  <figcaption>
+    <p>A protein backbone read as three strings, its <i>x</i>, <i>y</i> and <i>z</i> along the chain, with their harmonics below. Pluck it, then drag across the harmonics to take the high ones away :)</p>
+    <div class="controls">
+      <button class="pluck" id="pluck" type="button"><svg viewBox="0 0 34 16" aria-hidden="true"><path d="M2 8Q7 -3 12 8T22 8T32 8"/></svg>Pluck</button>
+      <button class="sound" id="mute" type="button" aria-pressed="true" aria-label="Sound" title="Sound is on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500l4.500 4v-13l-4.500 4z"/><path class="on" d="M15.500 9.200a4.200 4.200 0 0 1 0 5.600M18.200 6.500a8 8 0 0 1 0 11"/><path class="off" d="M16 9.500l5 5m0-5l-5 5"/></svg></button>
+    </div>
+  </figcaption>
+</figure>
+
+<section id="about">
+  <h2>About</h2>
+  <div class="text">
+    <p>I am a PhD student in computational biology at the University of Toronto, based at SickKids and affiliated with the Vector Institute. I have the great fortune of being co-supervised by <a href="https://www.sickkids.ca/en/staff/t/mike-tyers/">Mike Tyers</a> and <a href="https://www.cs.toronto.edu/~cmaddis/">Chris J. Maddison</a>.</p>
+    <p>One of the things I love about mathematics and the natural sciences is how much of the apparent complexity of a problem can disappear once we find the right way to think about it. In machine learning, I am particularly drawn to generative modeling and sampling, both as mathematical problems in their own right and as ways of studying systems whose behavior is difficult to understand analytically.</p>
+    <p>Most of my research so far has been on biomolecules, from molecular design to generative models of protein structure. I find it remarkable how much we have learned about the molecular mechanisms of disease and how often we still lack the means to act on that knowledge. I am excited about what advances in machine learning might make possible in drug discovery and, ultimately, for human health. I think it is a wonderful time to be a curious person in science.</p>
+  </div>
+</section>
+
+<section id="background">
+  <h2>Background</h2>
+  <div class="text">
+    <p>Before my PhD, I studied biology and mathematics at McMaster University.</p>
+    <ol class="path">
+      <li><span class="yr">2022</span><p>My first experience in computational biology was with <a href="https://www.lemieux.iric.ca/#home">Sébastien Lemieux</a> at the Université de Montréal, where I worked on predicting small-molecule activity from gene expression data. I am grateful to Sébastien for giving me a chance to explore the field when I knew very little about it.</p></li>
+      <li><span class="yr">2023</span><p>I later worked on ribosome assembly in <a href="https://www.joaquinortegalabonlinemcgill.com/">Joaquin Ortega</a>'s lab at McGill, where I was fortunate to learn experimental biology and cryo-EM from some wonderful people in the lab.</p></li>
+      <li><span class="yr">2024</span><p>I did my undergraduate thesis with <a href="https://mac-theobio.github.io/dushoff.html">Jonathan Dushoff</a> on the mathematics of dynamical systems, focusing on epidemic modeling. I learned a great deal from the way Jonathan thought about problems and am particularly grateful for the freedom and encouragement he gave me to pursue my own ideas. Some of my favourite memories from McMaster are of working through mathematical problems (and puzzles!) with him.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="research">
+  <h2>Research</h2>
+  <div class="text themes">
+    <div>
+      <h3>Learning and generative modeling</h3>
+      <p>I'm interested in what makes complex distributions learnable, and how much the difficulty of learning them depends on the way we represent the data and formulate the learning problem. I'm particularly curious about whether a better understanding of the structure of data can lead to simpler and more efficient generative models. Much of my current work explores these questions through protein structure generation, studying how models learn molecular geometry at different scales and how the representation of geometry affects the learning process.</p>
+    </div>
+    <div>
+      <h3>Probability and sampling</h3>
+      <p>The formulation of target distributions and efficient exploration of large combinatorial spaces. My work on Generative Flow Networks (GFlowNets) has explored how to control the concentration of a sampling distribution through the choice of reward.</p>
+    </div>
+    <div>
+      <h3>Biomolecular design</h3>
+      <p>Computational protein design and molecular recognition, with the longer-term goal of designing molecules to achieve specific biological effects. I have worked on Frizzled receptors and targets relevant to inflammatory bowel disease (IBD).</p>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Selected work</h2>
+  <div class="text">
+    <div class="work">
+      <p class="title">Discontinuous Epitope Fragments as Sufficient Target Templates for Efficient Binder Design</p>
+      <p class="meta">Zhenfeng Deng, Ruijie Hou, <strong>Ningrui Xie</strong>, Mike Tyers, Michał Koziarski.<br>NeurIPS 2025 Workshop.</p>
+    </div>
+    <div class="work">
+      <p class="title">Mathematical Approaches for Simulating Epidemic Progression: Addressing Limitations of the Linear Chain Trick in ODE Models</p>
+      <p class="meta">Undergraduate thesis, McMaster University, 2024.</p>
+    </div>
+  </div>
+</section>
+
+<section id="away">
+  <h2>Away from research</h2>
+  <div class="text">
+    <p>I played the violin for fourteen years, started my own string ensemble, and enjoy composing music in my spare time. My parents had hoped I'd pursue music professionally, but I had other plans (part of the reason I ended up studying in Canada!). Music is still a big part of my life!</p>
+    <p>I love skydiving and paragliding, am a certified freediver, and train in Muay Thai. I've always been fascinated by astronomy and enjoy building model aircraft. I'm always up for hotpot (extra spicy, please) and a long conversation about life and the universe ;)</p>
+    <p>There are so many things I want to learn and try, places I want to see, and different ways of life I'd love to experience. The list seems to get longer every year.</p>
+    <p>As much as I joke about retiring early, what I really want is the freedom to explore this world I'm so lucky to live in, and hopefully do something meaningful for it along the way!</p>
+  </div>
+  <figure class="altitude">
+    <svg viewBox="0 0 236 348" role="img" aria-label="A vertical scale of altitude. From the top: astronomy among the stars, then skydiving, paragliding and model aircraft in the air; violin, Muay Thai and hotpot at ground level; freediving below the waterline.">
+      <defs><linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="60" x2="0" y2="236"><stop offset="0" stop-color="#3aa9b8"/><stop offset="1" stop-color="#2460a7"/></linearGradient></defs>
+      <g fill="#3aa9b8"><circle cx="22" cy="18" r="2.6"/><circle cx="8" cy="30" r="1.500"/><circle cx="36" cy="8" r="1.300"/><circle cx="182" cy="12" r="1.500"/><circle cx="208" cy="30" r="2"/><circle cx="160" cy="34" r="1.100"/></g>
+      <path d="M22 34V58" fill="none" stroke="#3aa9b8" stroke-width="1.600" stroke-linecap="round" stroke-dasharray="0.1 6"/>
+      <path d="M22 62V236" fill="none" stroke="url(#sky)" stroke-width="1.600" stroke-linecap="round"/>
+      <path d="M22 236V326" fill="none" stroke="#0c2c84" stroke-width="1.600" stroke-linecap="round"/>
+      <path d="M2 236q7.250-5 14.500 0t14.500 0 14.500 0 14.500 0 14.500 0 14.500 0 14.500 0 14.500 0 14.500 0 14.500 0 14.500 0 14.500 0 14.500 0 14.500 0 14.500 0 14.500 0" fill="none" stroke="#2460a7" stroke-width="1.600" stroke-linecap="round"/>
+      <circle cx="22" cy="82" r="4.500" fill="#3aa9b8"/>
+      <circle cx="22" cy="130" r="4.500" fill="#3593b3"/>
+      <circle cx="22" cy="178" r="4.500" fill="#2d79ad"/>
+      <circle cx="22" cy="236" r="4.500" fill="#2460a7" stroke="#fff" stroke-width="2"/>
+      <circle cx="22" cy="298" r="4.500" fill="#0c2c84"/>
+      <text x="46" y="23">astronomy</text>
+      <text x="46" y="87">skydiving</text>
+      <text x="46" y="135">paragliding</text>
+      <text x="46" y="183">model aircraft</text>
+      <text x="46" y="222">violin, Muay Thai, hotpot</text>
+      <text x="46" y="303">freediving</text>
+    </svg>
+    <figcaption>Still filling in the gaps!</figcaption>
+  </figure>
+</section>
+
+</main>
+
+
+</body>
+</html>
